@@ -10,6 +10,6 @@ sudo usermod -aG sudo <username>
 ```
 PasswordAuthentication yes
 ...
-/etc/ssh/sshd_config
+HostKeyAlgorithms +ssh-rsa
 ```
 
